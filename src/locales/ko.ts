@@ -10,7 +10,7 @@ export const ko: LocaleBundle = {
     brand: 'TaurusXin Tools',
     title: '프로필 사진에 산타 모자 씌우기',
     heroSubtitle:
-      '무료 온라인 크리스마스 프사 제작기 — 30종의 고화질 산타 모자 스티커를 브라우저에서 바로 합성하세요. 서버 업로드 없이 안전하며 카카오톡·인스타그램·디스코드용 고화질 이미지를 워터마크 없이 저장할 수 있습니다.',
+      '무료 온라인 크리스마스 프사 제작기 — 35종의 고화질 산타 모자 스티커를 브라우저에서 바로 합성하세요. 서버 업로드 없이 안전하며 카카오톡·인스타그램·디스코드용 고화질 이미지를 워터마크 없이 저장할 수 있습니다.',
     nav: {
       languageMenuLabel: '언어 변경',
       blog: '블로그 방문',
@@ -79,7 +79,7 @@ export const ko: LocaleBundle = {
         {
           title: '산타 모자 선택 및 미세 조정',
           description:
-            '30종의 고화질 산타 모자 중 마음에 드는 디자인을 골라 위치, 크기, 각도, 좌우 반전을 조절하세요. 커플·단체 사진에는 모자를 여러 개 추가할 수 있습니다.',
+            '35종의 고화질 산타 모자 중 마음에 드는 디자인을 골라 위치, 크기, 각도, 좌우 반전을 조절하세요. 커플·단체 사진에는 모자를 여러 개 추가할 수 있습니다.',
         },
         {
           title: '워터마크 없이 고화질 저장',
@@ -99,7 +99,7 @@ export const ko: LocaleBundle = {
           icon: 'shield',
         },
         {
-          title: '30종의 고화질 투명 산타 모자',
+          title: '35종의 고화질 투명 산타 모자',
           description:
             '클래식 털모자부터 귀여운 일러스트 스타일, 니트 모자까지 깔끔한 투명 PNG 스티커를 제공합니다.',
           icon: 'sparkles',
@@ -149,7 +149,7 @@ export const ko: LocaleBundle = {
   seo: {
     title: '프로필 사진에 산타 모자 씌우기 🎄 무료 크리스마스 프사 제작기 | TaurusXin Tools',
     description:
-      '사진과 프로필에 무료로 산타 모자를 합성하는 온라인 도구. 30종 고화질 스티커, 다중 모자 추가·회전·반전 지원. 브라우저 로컬 처리로 개인정보 안전, 워터마크 없는 고화질 다운로드!',
+      '사진과 프로필에 무료로 산타 모자를 합성하는 온라인 도구. 35종 고화질 스티커, 다중 모자 추가·회전·반전 지원. 브라우저 로컬 처리로 개인정보 안전, 워터마크 없는 고화질 다운로드!',
     keywords: [
       '산타 모자 씌우기',
       '크리스마스 프사 만들기',
@@ -160,15 +160,15 @@ export const ko: LocaleBundle = {
       'Christmas hat generator',
     ],
     ogTitle: '프로필 사진에 산타 모자 씌우기 🎄 무료 크리스마스 프사 제작기',
-    ogDescription: '30종 고화질 산타 모자 원클릭 합성! 로컬 처리로 안전하고 워터마크 없이 무료 저장.',
-    ogImage: 'https://assets.taurusxin.com/tools/hats/og-image-en.jpg',
+    ogDescription: '35종 고화질 산타 모자 원클릭 합성! 로컬 처리로 안전하고 워터마크 없이 무료 저장.',
+    ogImage: '/og-image.jpg',
     ogImageAlt: '산타 모자 프로필 합성 예시',
     twitterTitle: '프로필 사진에 산타 모자 씌우기 - 무료 크리스마스 프사 제작',
-    twitterDescription: '30종 고화질 산타 모자로 연말 프로필 완성! 워터마크 없는 무료 다운로드.',
-    twitterImage: 'https://assets.taurusxin.com/tools/hats/twitter-image-en.jpg',
+    twitterDescription: '35종 고화질 산타 모자로 연말 프로필 완성! 워터마크 없는 무료 다운로드.',
+    twitterImage: '/og-image.jpg',
     itempropName: '프로필 사진에 산타 모자 씌우기',
     itempropDescription: '무료 온라인 크리스마스 프사 제작기 🎄 워터마크 없이 고화질 저장!',
-    itempropImage: 'https://assets.taurusxin.com/tools/hats/share-image-en.jpg',
+    itempropImage: '/wechat-share.jpg',
     ogLocale: 'ko_KR',
     appName: '산타 모자 프사 제작기',
     alternateName: 'Christmas Hat Generator',

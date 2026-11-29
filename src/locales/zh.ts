@@ -10,7 +10,7 @@ export const zh: LocaleBundle = {
     brand: 'TaurusXin Tools',
     title: '给头像加圣诞帽',
     heroSubtitle:
-      '免费在线圣诞头像制作工具 — 30 款高清圣诞帽素材，纯浏览器本地处理保护隐私，一键生成微信、QQ、抖音高清无水印圣诞头像。',
+      '免费在线圣诞头像制作工具 — 35 款高清圣诞帽素材，纯浏览器本地处理保护隐私，一键生成微信、QQ、抖音高清无水印圣诞头像。',
     nav: {
       languageMenuLabel: '切换语言',
       blog: '访问博客',
@@ -78,7 +78,7 @@ export const zh: LocaleBundle = {
         {
           title: '挑选圣诞帽并自由调整',
           description:
-            '从 30 款不同风格的圣诞帽中挑选心仪款式，自由拖拽位置、缩放大小、旋转角度或水平翻转，合照还可一键叠加多顶圣诞帽。',
+            '从 35 款不同风格的圣诞帽中挑选心仪款式，自由拖拽位置、缩放大小、旋转角度或水平翻转，合照还可一键叠加多顶圣诞帽。',
         },
         {
           title: '一键导出高清无水印头像',
@@ -98,7 +98,7 @@ export const zh: LocaleBundle = {
           icon: 'shield',
         },
         {
-          title: '30 款高清透明圣诞帽',
+          title: '35 款高清透明圣诞帽',
           description:
             '精选经典红白毛绒帽、卡通可爱帽、针织帽、麋鹿装饰帽等多种高清 PNG 素材，边缘清晰自然，完美融入任意风格头像。',
           icon: 'sparkles',
@@ -157,7 +157,7 @@ export const zh: LocaleBundle = {
   seo: {
     title: '头像加圣诞帽 🎄 在线给头像加圣诞帽 - 免费高清无水印圣诞头像制作工具 | TaurusXin Tools',
     description:
-      '免费在线头像加圣诞帽工具，提供 30 款高清圣诞帽素材，一键给照片和头像添加圣诞帽。纯浏览器本地处理保护隐私，支持多人合照叠加、自由拖拽缩放旋转，完美适配微信、QQ、抖音等社交平台，高清无水印下载！',
+      '免费在线头像加圣诞帽工具，提供 35 款高清圣诞帽素材，一键给照片和头像添加圣诞帽。纯浏览器本地处理保护隐私，支持多人合照叠加、自由拖拽缩放旋转，完美适配微信、QQ、抖音等社交平台，高清无水印下载！',
     keywords: [
       '头像加圣诞帽',
       '圣诞头像',
@@ -172,16 +172,16 @@ export const zh: LocaleBundle = {
       '无水印圣诞帽',
       'Christmas hat generator',
     ],
-    ogTitle: '头像加圣诞帽 🎄 想给谁戴圣诞帽就给谁戴',
-    ogDescription: '免费在线工具，30 款高清圣诞帽一键添加，本地处理保护隐私，高清无水印下载！',
-    ogImage: 'https://assets.taurusxin.com/tools/hats/og-image-zh.jpg',
+    ogTitle: '头像加圣诞帽 🎄 免费在线圣诞帽头像生成器',
+    ogDescription: '免费在线工具，35 款高清圣诞帽一键添加，本地处理保护隐私，高清无水印下载！',
+    ogImage: '/og-image.jpg',
     ogImageAlt: '头像加圣诞帽示例图',
     twitterTitle: '头像加圣诞帽 - 免费在线给头像加圣诞帽',
-    twitterDescription: '免费在线头像加圣诞帽工具，30 款高清素材，自由调整位置与角度，高清无水印下载。',
-    twitterImage: 'https://assets.taurusxin.com/tools/hats/twitter-image-zh.jpg',
-    itempropName: '头像加圣诞帽 - 想给谁戴圣诞帽就给谁戴',
+    twitterDescription: '免费在线头像加圣诞帽工具，35 款高清素材，自由调整位置与角度，高清无水印下载。',
+    twitterImage: '/og-image.jpg',
+    itempropName: '头像加圣诞帽 - 免费在线圣诞帽头像生成器',
     itempropDescription: '免费在线工具，一键给头像加圣诞帽 🎄 节日氛围拉满，高清无水印！',
-    itempropImage: 'https://assets.taurusxin.com/tools/hats/wechat-share-zh.jpg',
+    itempropImage: '/wechat-share.jpg',
     ogLocale: 'zh_CN',
     appName: '头像加圣诞帽',
     alternateName: 'Christmas Hat Generator',

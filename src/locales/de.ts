@@ -10,7 +10,7 @@ export const de: LocaleBundle = {
     brand: 'TaurusXin Tools',
     title: 'Weihnachtsmütze auf Avatar setzen',
     heroSubtitle:
-      'Kostenloser Online-Weihnachtsmützen-Generator — 30 HD-Nikolausmützen, 100 % lokale Bearbeitung im Browser für volle Privatsphäre und HD-Download ohne Wasserzeichen.',
+      'Kostenloser Online-Weihnachtsmützen-Generator — 35 HD-Nikolausmützen, 100 % lokale Bearbeitung im Browser für volle Privatsphäre und HD-Download ohne Wasserzeichen.',
     nav: {
       languageMenuLabel: 'Sprache wechseln',
       blog: 'Blog besuchen',
@@ -79,7 +79,7 @@ export const de: LocaleBundle = {
         {
           title: 'Weihnachtsmütze wählen & anpassen',
           description:
-            'Wähle aus 30 HD-Weihnachtsmützen, verschiebe, skaliere, drehe, spiegle oder füge mehrere Mützen für Gruppenfotos hinzu.',
+            'Wähle aus 35 HD-Weihnachtsmützen, verschiebe, skaliere, drehe, spiegle oder füge mehrere Mützen für Gruppenfotos hinzu.',
         },
         {
           title: 'Ohne Wasserzeichen in HD speichern',
@@ -99,7 +99,7 @@ export const de: LocaleBundle = {
           icon: 'shield',
         },
         {
-          title: '30 Kuratierte HD-Weihnachtsmützen',
+          title: '35 Kuratierte HD-Weihnachtsmützen',
           description:
             'Von klassischen Nikolausmützen bis hin zu verspielten Illustrationen als transparente PNG-Sticker.',
           icon: 'sparkles',
@@ -150,7 +150,7 @@ export const de: LocaleBundle = {
   seo: {
     title: 'Weihnachtsmütze auf Foto setzen kostenlos 🎄 Avatar Generator | TaurusXin Tools',
     description:
-      'Setze kostenlos eine Nikolausmütze auf dein Profilbild oder Foto. 30 HD-Mützen, mehrere Mützen für Gruppenfotos, 100 % privat im Browser und HD-Download ohne Wasserzeichen.',
+      'Setze kostenlos eine Nikolausmütze auf dein Profilbild oder Foto. 35 HD-Mützen, mehrere Mützen für Gruppenfotos, 100 % privat im Browser und HD-Download ohne Wasserzeichen.',
     keywords: [
       'Weihnachtsmütze auf Foto setzen',
       'Nikolausmütze Profilbild',
@@ -159,15 +159,15 @@ export const de: LocaleBundle = {
       'Christmas hat generator',
     ],
     ogTitle: 'Weihnachtsmütze auf Foto setzen 🎄 Kostenloser Generator',
-    ogDescription: '30 HD-Weihnachtsmützen direkt im Browser hinzufügen. 100 % privat & ohne Wasserzeichen.',
-    ogImage: 'https://assets.taurusxin.com/tools/hats/og-image-en.jpg',
+    ogDescription: '35 HD-Weihnachtsmützen direkt im Browser hinzufügen. 100 % privat & ohne Wasserzeichen.',
+    ogImage: '/og-image.jpg',
     ogImageAlt: 'Beispiel Weihnachtsmützen-Generator',
     twitterTitle: 'Weihnachtsmütze auf Foto setzen — Kostenlos Online',
     twitterDescription: 'Verleihe deinem Profilbild in Sekunden eine HD-Weihnachtsmütze, ganz ohne Wasserzeichen.',
-    twitterImage: 'https://assets.taurusxin.com/tools/hats/twitter-image-en.jpg',
+    twitterImage: '/og-image.jpg',
     itempropName: 'Weihnachtsmütze auf Foto setzen',
     itempropDescription: 'Kostenloses Online-Tool für festliche Avatare mit HD-Weihnachtsmütze 🎄',
-    itempropImage: 'https://assets.taurusxin.com/tools/hats/share-image-en.jpg',
+    itempropImage: '/wechat-share.jpg',
     ogLocale: 'de_DE',
     appName: 'Weihnachtsmützen-Generator',
     alternateName: 'Christmas Hat Generator',

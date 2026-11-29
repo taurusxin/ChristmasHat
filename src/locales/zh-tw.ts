@@ -10,7 +10,7 @@ export const zhTw: LocaleBundle = {
     brand: 'TaurusXin Tools',
     title: '幫頭像加聖誕帽',
     heroSubtitle:
-      '免費線上聖誕頭像製作工具 — 30 款高畫質聖誕帽貼紙，純瀏覽器本機處理保護隱私，一鍵製作 LINE、Instagram、Discord、Facebook 高畫質無浮水印聖誕頭像。',
+      '免費線上聖誕頭像製作工具 — 35 款高畫質聖誕帽貼紙，純瀏覽器本機處理保護隱私，一鍵製作 LINE、Instagram、Discord、Facebook 高畫質無浮水印聖誕頭像。',
     nav: {
       languageMenuLabel: '切換語言',
       blog: '造訪部落格',
@@ -78,7 +78,7 @@ export const zhTw: LocaleBundle = {
         {
           title: '挑選聖誕帽並自由調整',
           description:
-            '從 30 款高畫質聖誕帽中挑選喜愛樣式，自由移動、縮放、旋轉或水平翻轉，合照還可同時疊加多頂聖誕帽。',
+            '從 35 款高畫質聖誕帽中挑選喜愛樣式，自由移動、縮放、旋轉或水平翻轉，合照還可同時疊加多頂聖誕帽。',
         },
         {
           title: '一鍵匯出高畫質無浮水印圖片',
@@ -98,7 +98,7 @@ export const zhTw: LocaleBundle = {
           icon: 'shield',
         },
         {
-          title: '30 款精選高畫質透明聖誕帽',
+          title: '35 款精選高畫質透明聖誕帽',
           description:
             '包含經典紅白毛絨帽、可愛插畫帽、針織帽與節慶飾品，透明邊緣清晰自然。',
           icon: 'sparkles',
@@ -148,7 +148,7 @@ export const zhTw: LocaleBundle = {
   seo: {
     title: '幫頭像加聖誕帽 🎄 線上免費聖誕帽產生器 - 高畫質無浮水印 | TaurusXin Tools',
     description:
-      '免費線上聖誕帽製作工具，提供 30 款高畫質透明聖誕帽素材，支援自由拖曳縮放旋轉、水平翻轉與多人合照疊加。純瀏覽器本機處理保護隱私，高畫質無浮水印下載！',
+      '免費線上聖誕帽製作工具，提供 35 款高畫質透明聖誕帽素材，支援自由拖曳縮放旋轉、水平翻轉與多人合照疊加。純瀏覽器本機處理保護隱私，高畫質無浮水印下載！',
     keywords: [
       '頭像加聖誕帽',
       '聖誕帽產生器',
@@ -160,15 +160,15 @@ export const zhTw: LocaleBundle = {
       '無浮水印聖誕帽',
     ],
     ogTitle: '幫頭像加聖誕帽 🎄 免費線上聖誕帽產生器',
-    ogDescription: '30 款高畫質聖誕帽一鍵加上，本機處理保護隱私，免費無浮水印下載！',
-    ogImage: 'https://assets.taurusxin.com/tools/hats/og-image-zh.jpg',
+    ogDescription: '35 款高畫質聖誕帽一鍵加上，本機處理保護隱私，免費無浮水印下載！',
+    ogImage: '/og-image.jpg',
     ogImageAlt: '頭像加聖誕帽範例圖',
     twitterTitle: '幫頭像加聖誕帽 - 免費線上聖誕頭像製作工具',
-    twitterDescription: '30 款高畫質聖誕帽素材，自由調整大小與角度，高畫質無浮水印免費下載。',
-    twitterImage: 'https://assets.taurusxin.com/tools/hats/twitter-image-zh.jpg',
+    twitterDescription: '35 款高畫質聖誕帽素材，自由調整大小與角度，高畫質無浮水印免費下載。',
+    twitterImage: '/og-image.jpg',
     itempropName: '幫頭像加聖誕帽 - 免費線上聖誕帽產生器',
     itempropDescription: '免費線上工具，一鍵幫頭像加上聖誕帽 🎄 高畫質無浮水印！',
-    itempropImage: 'https://assets.taurusxin.com/tools/hats/wechat-share-zh.jpg',
+    itempropImage: '/wechat-share.jpg',
     ogLocale: 'zh_TW',
     appName: '幫頭像加聖誕帽',
     alternateName: 'Christmas Hat Generator',

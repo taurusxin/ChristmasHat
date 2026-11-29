@@ -10,7 +10,7 @@ export const ja: LocaleBundle = {
     brand: 'TaurusXin Tools',
     title: 'アイコンにサンタ帽をかぶせる',
     heroSubtitle:
-      '無料のオンラインサンタ帽加工ツール — 30種類の高画質サンタ帽スタンプを用意。ブラウザ内で完結するため画像はサーバーに送信されず、X（Twitter）・LINE・Discord用のクリスマスアイコンを透かしなしで作成できます。',
+      '無料のオンラインサンタ帽加工ツール — 35種類の高画質サンタ帽スタンプを用意。ブラウザ内で完結するため画像はサーバーに送信されず、X（Twitter）・LINE・Discord用のクリスマスアイコンを透かしなしで作成できます。',
     nav: {
       languageMenuLabel: '言語を切り替え',
       blog: 'ブログを見る',
@@ -79,7 +79,7 @@ export const ja: LocaleBundle = {
         {
           title: 'サンタ帽を選んで自由に調整',
           description:
-            '30種類のサンタ帽から好きなデザインを選び、位置・サイズ・角度・左右反転を自由に調整。「帽子を追加」で複数人にも対応します。',
+            '35種類のサンタ帽から好きなデザインを選び、位置・サイズ・角度・左右反転を自由に調整。「帽子を追加」で複数人にも対応します。',
         },
         {
           title: '透かしなしの高画質画像を保存',
@@ -99,7 +99,7 @@ export const ja: LocaleBundle = {
           icon: 'shield',
         },
         {
-          title: '30種類の高画質透過サンタ帽',
+          title: '35種類の高画質透過サンタ帽',
           description:
             '定番の赤いサンタ帽から可愛いイラスト風、ニット帽風まで幅広い透過PNGスタンプを収録しています。',
           icon: 'sparkles',
@@ -152,7 +152,7 @@ export const ja: LocaleBundle = {
   seo: {
     title: 'アイコンにサンタ帽をかぶせる 🎄 無料クリスマスアイコン作成ツール | TaurusXin Tools',
     description:
-      '写真やSNSアイコンに無料でサンタ帽を追加できるオンラインツール。30種類の高画質透過スタンプ、複数帽子追加・反転・回転に対応。ブラウザ内完結でプライバシー安心、透かしなし高画質保存！',
+      '写真やSNSアイコンに無料でサンタ帽を追加できるオンラインツール。35種類の高画質透過スタンプ、複数帽子追加・反転・回転に対応。ブラウザ内完結でプライバシー安心、透かしなし高画質保存！',
     keywords: [
       'サンタ帽 アイコン',
       'アイコン サンタ帽 合成',
@@ -164,15 +164,15 @@ export const ja: LocaleBundle = {
       'Christmas hat generator',
     ],
     ogTitle: 'アイコンにサンタ帽をかぶせる 🎄 無料クリスマスアイコンメーカー',
-    ogDescription: '30種類の高画質サンタ帽をワンクリック合成！ブラウザ内処理で安心、透かしなし無料保存。',
-    ogImage: 'https://assets.taurusxin.com/tools/hats/og-image-en.jpg',
+    ogDescription: '35種類の高画質サンタ帽をワンクリック合成！ブラウザ内処理で安心、透かしなし無料保存。',
+    ogImage: '/og-image.jpg',
     ogImageAlt: 'サンタ帽アイコン加工ツールサンプル',
     twitterTitle: 'アイコンにサンタ帽をかぶせる - 無料クリスマスアイコン作成',
-    twitterDescription: '30種類の高画質サンタ帽でSNSアイコンをクリスマス仕様に！透かしなし無料ダウンロード。',
-    twitterImage: 'https://assets.taurusxin.com/tools/hats/twitter-image-en.jpg',
+    twitterDescription: '35種類の高画質サンタ帽でSNSアイコンをクリスマス仕様に！透かしなし無料ダウンロード。',
+    twitterImage: '/og-image.jpg',
     itempropName: 'アイコンにサンタ帽をかぶせる - 無料クリスマスアイコンメーカー',
     itempropDescription: '写真やアイコンにサンタ帽を無料合成 🎄 透かしなし高画質！',
-    itempropImage: 'https://assets.taurusxin.com/tools/hats/share-image-en.jpg',
+    itempropImage: '/wechat-share.jpg',
     ogLocale: 'ja_JP',
     appName: 'サンタ帽アイコンメーカー',
     alternateName: 'Christmas Hat Generator',

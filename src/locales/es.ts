@@ -10,7 +10,7 @@ export const es: LocaleBundle = {
     brand: 'TaurusXin Tools',
     title: 'Añadir Gorro de Navidad al Avatar',
     heroSubtitle:
-      'Generador gratuito de gorros navideños en línea — 30 stickers HD de Papá Noel, edición 100 % privada en tu navegador y descarga en alta calidad sin marcas de agua.',
+      'Generador gratuito de gorros navideños en línea — 35 stickers HD de Papá Noel, edición 100 % privada en tu navegador y descarga en alta calidad sin marcas de agua.',
     nav: {
       languageMenuLabel: 'Cambiar idioma',
       blog: 'Visitar Blog',
@@ -79,7 +79,7 @@ export const es: LocaleBundle = {
         {
           title: 'Elige un Gorro y Ajústalo',
           description:
-            'Explora 30 gorros navideños en HD. Mueve, cambia el tamaño, rota, voltea o añade varios gorros para fotos en grupo.',
+            'Explora 35 gorros navideños en HD. Mueve, cambia el tamaño, rota, voltea o añade varios gorros para fotos en grupo.',
         },
         {
           title: 'Descarga en HD Sin Marcas de Agua',
@@ -99,7 +99,7 @@ export const es: LocaleBundle = {
           icon: 'shield',
         },
         {
-          title: '30 Gorros Navideños HD Transparentes',
+          title: '35 Gorros Navideños HD Transparentes',
           description:
             'Gorros clásicos de felpa roja, ilustraciones divertidas y estilos festivos con bordes nítidos.',
           icon: 'sparkles',
@@ -150,7 +150,7 @@ export const es: LocaleBundle = {
   seo: {
     title: 'Poner Gorro de Navidad a Fotos Gratis 🎄 Generador de Avatar Navideño | TaurusXin Tools',
     description:
-      'Herramienta online gratis para añadir gorros de Papá Noel a tus fotos y avatares. 30 stickers HD, múltiples gorros, edición 100 % privada en el navegador y descarga sin marca de agua.',
+      'Herramienta online gratis para añadir gorros de Papá Noel a tus fotos y avatares. 35 stickers HD, múltiples gorros, edición 100 % privada en el navegador y descarga sin marca de agua.',
     keywords: [
       'poner gorro de navidad a foto',
       'gorro de papa noel online',
@@ -160,15 +160,15 @@ export const es: LocaleBundle = {
       'Christmas hat generator',
     ],
     ogTitle: 'Poner Gorro de Navidad a Fotos 🎄 Generador Online Gratis',
-    ogDescription: '30 gorros navideños HD para tus fotos y avatares. 100 % privado y sin marca de agua.',
-    ogImage: 'https://assets.taurusxin.com/tools/hats/og-image-en.jpg',
+    ogDescription: '35 gorros navideños HD para tus fotos y avatares. 100 % privado y sin marca de agua.',
+    ogImage: '/og-image.jpg',
     ogImageAlt: 'Ejemplo de generador de gorro de Navidad',
     twitterTitle: 'Poner Gorro de Navidad a Fotos Gratis Online',
     twitterDescription: 'Añade gorros de Papá Noel HD a tus avatares al instante y sin marcas de agua.',
-    twitterImage: 'https://assets.taurusxin.com/tools/hats/twitter-image-en.jpg',
+    twitterImage: '/og-image.jpg',
     itempropName: 'Poner Gorro de Navidad a Fotos Gratis',
     itempropDescription: 'Herramienta gratuita para añadir gorros navideños HD a tus avatares 🎄',
-    itempropImage: 'https://assets.taurusxin.com/tools/hats/share-image-en.jpg',
+    itempropImage: '/wechat-share.jpg',
     ogLocale: 'es_ES',
     appName: 'Generador de Gorros de Navidad',
     alternateName: 'Christmas Hat Generator',

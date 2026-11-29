@@ -10,7 +10,7 @@ export const en: LocaleBundle = {
     brand: 'TaurusXin Tools',
     title: 'Add Christmas Hat to Avatar',
     heroSubtitle:
-      'Free online Christmas hat generator — 30 HD Santa hat stickers, 100% private local browser editing, zero watermark HD downloads for every social profile.',
+      'Free online Christmas hat generator — 35 HD Santa hat stickers, 100% private local browser editing, zero watermark HD downloads for every social profile.',
     nav: {
       languageMenuLabel: 'Switch language',
       blog: 'Visit Blog',
@@ -79,7 +79,7 @@ export const en: LocaleBundle = {
         {
           title: 'Pick a Santa Hat & Fine-Tune',
           description:
-            'Browse 30 curated HD Christmas hats. Drag to position, resize, rotate, flip horizontally, or add multiple hats for couples and group shots.',
+            'Browse 35 curated HD Christmas hats. Drag to position, resize, rotate, flip horizontally, or add multiple hats for couples and group shots.',
         },
         {
           title: 'Download HD Without Watermarks',
@@ -99,7 +99,7 @@ export const en: LocaleBundle = {
           icon: 'shield',
         },
         {
-          title: '30 Curated HD Santa Hats',
+          title: '35 Curated HD Santa Hats',
           description:
             'Classic red plush hats, cute cartoon designs, knitted beanies, and festive holiday accessories with clean transparent PNG edges.',
           icon: 'sparkles',
@@ -158,7 +158,7 @@ export const en: LocaleBundle = {
   seo: {
     title: 'Christmas Hat Generator 🎄 Add Santa Hat to Photos Online Free | TaurusXin Tools',
     description:
-      'Free online Christmas hat generator with 30 HD Santa hat stickers. Drag, resize, rotate, flip, and add multiple hats right in your browser with 100% privacy. Perfect for holiday avatars on Discord, X, Instagram, and WeChat — HD download, zero watermark!',
+      'Free online Christmas hat generator with 35 HD Santa hat stickers. Drag, resize, rotate, flip, and add multiple hats right in your browser with 100% privacy. Perfect for holiday avatars on Discord, X, Instagram, and WeChat — HD download, zero watermark!',
     keywords: [
       'Christmas hat generator',
       'Santa hat maker',
@@ -173,16 +173,16 @@ export const en: LocaleBundle = {
     ],
     ogTitle: 'Christmas Hat Generator 🎄 Add Santa Hat to Your Photos',
     ogDescription:
-      'Free online tool to add festive Santa hats to your photos. 30 HD styles, 100% private local editing, zero watermark!',
-    ogImage: 'https://assets.taurusxin.com/tools/hats/og-image-en.jpg',
+      'Free online tool to add festive Santa hats to your photos. 35 HD styles, 100% private local editing, zero watermark!',
+    ogImage: '/og-image.jpg',
     ogImageAlt: 'Christmas Hat Generator Example',
     twitterTitle: 'Christmas Hat Generator - Add Santa Hat to Photos Free',
     twitterDescription:
-      'Free online Christmas hat generator with 30 HD Santa hats. Private browser editing & instant watermark-free download!',
-    twitterImage: 'https://assets.taurusxin.com/tools/hats/twitter-image-en.jpg',
+      'Free online Christmas hat generator with 35 HD Santa hats. Private browser editing & instant watermark-free download!',
+    twitterImage: '/og-image.jpg',
     itempropName: 'Christmas Hat Generator - Add Santa Hat to Photos',
     itempropDescription: 'Free online tool. Add festive Christmas hats to your photos instantly 🎄',
-    itempropImage: 'https://assets.taurusxin.com/tools/hats/share-image-en.jpg',
+    itempropImage: '/wechat-share.jpg',
     ogLocale: 'en_US',
     appName: 'Christmas Hat Generator',
     alternateName: '头像加圣诞帽',

@@ -8,6 +8,9 @@ const isDev = process.env.NODE_ENV === 'development'
 
 function convertToProxyUrl(url: string): string {
   if (!isDev) return url
+  if (url.startsWith('https://cdn.taurusxin.com')) {
+    return url.replace('https://cdn.taurusxin.com', `${BASE_PATH}/proxy/cdn`)
+  }
   if (url.startsWith('https://assets.taurusxin.com')) {
     return url.replace('https://assets.taurusxin.com', `${BASE_PATH}/proxy/assets`)
   }

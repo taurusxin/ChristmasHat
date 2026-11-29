@@ -20,11 +20,22 @@ function buildAlternateLanguages(): Record<string, string> {
   return alternates
 }
 
+export function resolveShareAssetUrl(pathOrUrl: string): string {
+  if (pathOrUrl.startsWith('http://') || pathOrUrl.startsWith('https://')) {
+    return pathOrUrl
+  }
+  const normalized = pathOrUrl.startsWith('/') ? pathOrUrl : `/${pathOrUrl}`
+  return `${SITE_URL}${normalized}`
+}
+
 export const ALTERNATE_LANGUAGES = buildAlternateLanguages()
 
 export function generateLocaleMetadata(locale: Locale, isRoot = false): Metadata {
   const { seo } = getLocaleBundle(locale)
   const canonicalUrl = isRoot ? `${SITE_URL}/` : `${SITE_URL}/${locale}/`
+  const ogImageUrl = resolveShareAssetUrl(seo.ogImage)
+  const twitterImageUrl = resolveShareAssetUrl(seo.twitterImage)
+  const wechatImageUrl = resolveShareAssetUrl(seo.itempropImage)
   const alternateOgLocales = LOCALE_LIST.map((item) => item.seo.ogLocale).filter(
     (ogLoc) => ogLoc !== seo.ogLocale
   )
@@ -89,10 +100,18 @@ export function generateLocaleMetadata(locale: Locale, isRoot = false): Metadata
       alternateLocale: alternateOgLocales,
       images: [
         {
-          url: seo.ogImage,
+          url: ogImageUrl,
           width: 1200,
           height: 630,
           alt: seo.ogImageAlt,
+          type: 'image/jpeg',
+        },
+        {
+          url: wechatImageUrl,
+          width: 400,
+          height: 400,
+          alt: seo.ogImageAlt,
+          type: 'image/jpeg',
         },
       ],
     },
@@ -104,7 +123,7 @@ export function generateLocaleMetadata(locale: Locale, isRoot = false): Metadata
       site: '@TaurusXin',
       images: [
         {
-          url: seo.twitterImage,
+          url: twitterImageUrl,
           alt: seo.ogImageAlt,
         },
       ],
@@ -134,7 +153,7 @@ export function generateStructuredData(locale: Locale, isRoot = false) {
         alternateName: seo.alternateName,
         description: seo.description,
         url: pageUrl,
-        image: seo.ogImage,
+        image: resolveShareAssetUrl(seo.ogImage),
         applicationCategory: 'DesignApplication',
         applicationSubCategory: 'PhotoEditor',
         operatingSystem: 'All',

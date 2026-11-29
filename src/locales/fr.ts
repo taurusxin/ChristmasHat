@@ -10,7 +10,7 @@ export const fr: LocaleBundle = {
     brand: 'TaurusXin Tools',
     title: 'Ajouter un Bonnet de Noël à un Avatar',
     heroSubtitle:
-      'Outil gratuit en ligne pour ajouter un bonnet de Père Noël — 30 stickers HD, traitement 100 % local dans votre navigateur et téléchargement haute définition sans filigrane.',
+      'Outil gratuit en ligne pour ajouter un bonnet de Père Noël — 35 stickers HD, traitement 100 % local dans votre navigateur et téléchargement haute définition sans filigrane.',
     nav: {
       languageMenuLabel: 'Changer de langue',
       blog: 'Visiter le Blog',
@@ -79,7 +79,7 @@ export const fr: LocaleBundle = {
         {
           title: 'Choisissez et Ajustez votre Bonnet',
           description:
-            'Parcourez 30 bonnets de Père Noël HD. Déplacez, redimensionnez, pivotez, retournez ou ajoutez plusieurs bonnets.',
+            'Parcourez 35 bonnets de Père Noël HD. Déplacez, redimensionnez, pivotez, retournez ou ajoutez plusieurs bonnets.',
         },
         {
           title: 'Téléchargez en HD Sans Filigrane',
@@ -99,7 +99,7 @@ export const fr: LocaleBundle = {
           icon: 'shield',
         },
         {
-          title: '30 Bonnets de Père Noël HD',
+          title: '35 Bonnets de Père Noël HD',
           description:
             'Des bonnets rouges classiques aux modèles illustrés festifs en PNG transparent haute résolution.',
           icon: 'sparkles',
@@ -150,7 +150,7 @@ export const fr: LocaleBundle = {
   seo: {
     title: 'Ajouter un Bonnet de Noël sur une Photo Gratuit 🎄 | TaurusXin Tools',
     description:
-      'Ajoutez gratuitement un bonnet de Père Noël à vos photos et avatars en ligne. 30 stickers HD, multi-bonnets, traitement 100 % local dans le navigateur et téléchargement sans filigrane.',
+      'Ajoutez gratuitement un bonnet de Père Noël à vos photos et avatars en ligne. 35 stickers HD, multi-bonnets, traitement 100 % local dans le navigateur et téléchargement sans filigrane.',
     keywords: [
       'ajouter bonnet de noel photo',
       'bonnet pere noel avatar',
@@ -159,15 +159,15 @@ export const fr: LocaleBundle = {
       'Christmas hat generator',
     ],
     ogTitle: 'Ajouter un Bonnet de Noël sur une Photo 🎄 Gratuit en Ligne',
-    ogDescription: '30 bonnets de Père Noël HD à poser sur vos avatars. 100 % privé et sans filigrane.',
-    ogImage: 'https://assets.taurusxin.com/tools/hats/og-image-en.jpg',
+    ogDescription: '35 bonnets de Père Noël HD à poser sur vos avatars. 100 % privé et sans filigrane.',
+    ogImage: '/og-image.jpg',
     ogImageAlt: 'Exemple de générateur de bonnet de Noël',
     twitterTitle: 'Ajouter un Bonnet de Noël sur une Photo Gratuit',
-    twitterDescription: 'Créez votre avatar de Noël en HD avec 30 bonnets gratuits, sans filigrane.',
-    twitterImage: 'https://assets.taurusxin.com/tools/hats/twitter-image-en.jpg',
+    twitterDescription: 'Créez votre avatar de Noël en HD avec 35 bonnets gratuits, sans filigrane.',
+    twitterImage: '/og-image.jpg',
     itempropName: 'Ajouter un Bonnet de Noël sur une Photo',
     itempropDescription: 'Outil gratuit pour ajouter un bonnet de Noël HD à vos avatars 🎄',
-    itempropImage: 'https://assets.taurusxin.com/tools/hats/share-image-en.jpg',
+    itempropImage: '/wechat-share.jpg',
     ogLocale: 'fr_FR',
     appName: 'Générateur de Bonnet de Noël',
     alternateName: 'Christmas Hat Generator',

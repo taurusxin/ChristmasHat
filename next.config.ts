@@ -38,6 +38,10 @@ const nextConfig: NextConfig = {
         async rewrites() {
           return [
             {
+              source: '/proxy/cdn/:path*',
+              destination: 'https://cdn.taurusxin.com/:path*',
+            },
+            {
               source: '/proxy/tools/:path*',
               destination: 'https://tools.taurusxin.com/:path*',
             },
