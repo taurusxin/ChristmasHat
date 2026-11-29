@@ -13,7 +13,7 @@ const nextConfig: NextConfig = {
   // Only enable static HTML export when explicitly requested (e.g. `pnpm run build:static` for Nginx/Apache).
   // On Vercel, native Next.js mode serves `basePath` assets properly while still statically pre-rendering all routes (SSG).
   ...(isStaticExport ? { output: 'export' } : {}),
-  trailingSlash: false,
+  trailingSlash: true,
   images: {
     unoptimized: true,
   },
@@ -24,7 +24,7 @@ const nextConfig: NextConfig = {
           return [
             {
               source: '/',
-              destination: basePath,
+              destination: `${basePath}/`,
               basePath: false,
               permanent: false,
             },

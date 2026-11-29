@@ -1,11 +1,18 @@
 # Nginx Configuration Example for Christmas Hat Generator (Next.js Static Export)
-# Place inside your nginx server block for https://tools.taurusxin.com
+#
+# 目录式导出结构（pnpm run build:static 生成的 out/）：
+#   out/index.html
+#   out/zh/index.html
+#   out/zh-tw/index.html
+#   out/en/index.html
+#   out/ja/index.html ...
+#
+# 方式 A：直接放到网站根目录的 /hat 文件夹下（例如 /www/wwwroot/tools.taurusxin.com/hat/）
+# 此时使用 server 块的 root 即可，无需 alias：
 
 location /hat/ {
-    alias /path/to/your/out/;
-
-    # Prefer pre-rendered static HTML files (/hat/zh -> zh.html, /hat/en -> en.html)
-    try_files $uri $uri.html $uri/ /hat/index.html;
+    index index.html;
+    try_files $uri $uri/ /hat/index.html;
 
     # Gzip compression
     gzip on;
@@ -36,3 +43,10 @@ location /hat/ {
     add_header X-Content-Type-Options "nosniff" always;
     add_header Referrer-Policy "strict-origin-when-cross-origin" always;
 }
+
+# 方式 B：如果 out/ 不在网站根目录下，而是单独存放在其他路径，使用 alias：
+# location /hat/ {
+#     alias /path/to/your/out/;
+#     index index.html;
+#     try_files $uri $uri/ /hat/index.html;
+# }

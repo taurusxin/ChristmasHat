@@ -1,10 +1,10 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import Link from 'next/link'
 import { Check, ChevronDown, ExternalLink, Languages, Sparkles } from 'lucide-react'
 import { trackEvent } from '@/lib/analytics'
 import {
+  BASE_PATH,
   getLocaleBundle,
   LOCALE_LIST,
   LOCALE_STORAGE_KEY,
@@ -60,8 +60,8 @@ export function Header({ locale, dict }: HeaderProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/85 backdrop-blur-md dark:border-slate-800/80 dark:bg-slate-950/85">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 sm:px-6">
-        <Link
-          href={`/${locale}`}
+        <a
+          href={`${BASE_PATH}/${locale}/`}
           className="group flex items-center gap-2.5 text-slate-900 dark:text-slate-100"
         >
           <span
@@ -79,7 +79,7 @@ export function Header({ locale, dict }: HeaderProps) {
               {dict.brand}
             </span>
           </div>
-        </Link>
+        </a>
 
         <nav aria-label="Primary" className="flex items-center gap-2">
           <a
@@ -128,9 +128,9 @@ export function Header({ locale, dict }: HeaderProps) {
                 {LOCALE_LIST.map((item) => {
                   const isActive = item.code === locale
                   return (
-                    <Link
+                    <a
                       key={item.code}
-                      href={`/${item.code}`}
+                      href={`${BASE_PATH}/${item.code}/`}
                       hrefLang={item.dictionary.htmlLang}
                       role="menuitem"
                       onClick={() => handleSelectLanguage(item.code)}
@@ -142,7 +142,7 @@ export function Header({ locale, dict }: HeaderProps) {
                     >
                       <span>{item.nativeName}</span>
                       {isActive && <Check className="h-3.5 w-3.5 shrink-0" />}
-                    </Link>
+                    </a>
                   )
                 })}
               </div>

@@ -1,6 +1,5 @@
-import Link from 'next/link'
 import { ChevronDown, Layers, ShieldCheck, Smartphone, Sparkles } from 'lucide-react'
-import { LOCALE_LIST, type Dictionary, type FeatureItem, type Locale } from '@/lib/i18n'
+import { BASE_PATH, LOCALE_LIST, type Dictionary, type FeatureItem, type Locale } from '@/lib/i18n'
 
 interface SEOContentSectionsProps {
   locale: Locale
@@ -127,16 +126,16 @@ export function SEOContentSections({ locale, dict }: SEOContentSectionsProps) {
         <p className="mb-3">{dict.footer.privacyNote}</p>
         <div className="mb-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
           {LOCALE_LIST.map((item) => (
-            <Link
+            <a
               key={item.code}
-              href={`/${item.code}`}
+              href={`${BASE_PATH}/${item.code}/`}
               hrefLang={item.dictionary.htmlLang}
               className={`transition hover:text-[#c41e3a] hover:underline ${
                 locale === item.code ? 'font-semibold text-slate-800 dark:text-slate-100' : ''
               }`}
             >
               {item.nativeName}
-            </Link>
+            </a>
           ))}
         </div>
         <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">

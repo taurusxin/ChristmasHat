@@ -11,7 +11,7 @@ import {
 function buildAlternateLanguages(): Record<string, string> {
   const alternates: Record<string, string> = {}
   for (const bundle of LOCALE_LIST) {
-    const url = `${SITE_URL}/${bundle.code}`
+    const url = `${SITE_URL}/${bundle.code}/`
     for (const hreflang of bundle.hreflangs) {
       alternates[hreflang] = url
     }
@@ -24,7 +24,7 @@ export const ALTERNATE_LANGUAGES = buildAlternateLanguages()
 
 export function generateLocaleMetadata(locale: Locale, isRoot = false): Metadata {
   const { seo } = getLocaleBundle(locale)
-  const canonicalUrl = isRoot ? `${SITE_URL}/` : `${SITE_URL}/${locale}`
+  const canonicalUrl = isRoot ? `${SITE_URL}/` : `${SITE_URL}/${locale}/`
   const alternateOgLocales = LOCALE_LIST.map((item) => item.seo.ogLocale).filter(
     (ogLoc) => ogLoc !== seo.ogLocale
   )
@@ -122,7 +122,7 @@ export function generateLocaleMetadata(locale: Locale, isRoot = false): Metadata
 
 export function generateStructuredData(locale: Locale, isRoot = false) {
   const { seo, dictionary } = getLocaleBundle(locale)
-  const pageUrl = isRoot ? `${SITE_URL}/` : `${SITE_URL}/${locale}`
+  const pageUrl = isRoot ? `${SITE_URL}/` : `${SITE_URL}/${locale}/`
 
   return {
     '@context': 'https://schema.org',

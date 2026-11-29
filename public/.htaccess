@@ -5,37 +5,37 @@
   RewriteEngine On
   RewriteBase /hat/
 
-  # 语言检测和重定向 (仅对根路径生效，静态语言路径直接返回预渲染 HTML)
+  # 语言检测和重定向 (仅对根路径生效，静态语言路径直接命中 /hat/<lang>/index.html)
   RewriteCond %{REQUEST_URI} ^/hat/?$
   RewriteCond %{HTTP:Accept-Language} ^zh-(tw|hk|mo|hant) [NC]
-  RewriteRule ^$ /hat/zh-tw [R=302,L]
+  RewriteRule ^$ /hat/zh-tw/ [R=302,L]
 
   RewriteCond %{REQUEST_URI} ^/hat/?$
   RewriteCond %{HTTP:Accept-Language} ^zh [NC]
-  RewriteRule ^$ /hat/zh [R=302,L]
+  RewriteRule ^$ /hat/zh/ [R=302,L]
 
   RewriteCond %{REQUEST_URI} ^/hat/?$
   RewriteCond %{HTTP:Accept-Language} ^ja [NC]
-  RewriteRule ^$ /hat/ja [R=302,L]
+  RewriteRule ^$ /hat/ja/ [R=302,L]
 
   RewriteCond %{REQUEST_URI} ^/hat/?$
   RewriteCond %{HTTP:Accept-Language} ^ko [NC]
-  RewriteRule ^$ /hat/ko [R=302,L]
+  RewriteRule ^$ /hat/ko/ [R=302,L]
 
   RewriteCond %{REQUEST_URI} ^/hat/?$
   RewriteCond %{HTTP:Accept-Language} ^es [NC]
-  RewriteRule ^$ /hat/es [R=302,L]
+  RewriteRule ^$ /hat/es/ [R=302,L]
 
   RewriteCond %{REQUEST_URI} ^/hat/?$
   RewriteCond %{HTTP:Accept-Language} ^fr [NC]
-  RewriteRule ^$ /hat/fr [R=302,L]
+  RewriteRule ^$ /hat/fr/ [R=302,L]
 
   RewriteCond %{REQUEST_URI} ^/hat/?$
   RewriteCond %{HTTP:Accept-Language} ^de [NC]
-  RewriteRule ^$ /hat/de [R=302,L]
+  RewriteRule ^$ /hat/de/ [R=302,L]
 
   RewriteCond %{REQUEST_URI} ^/hat/?$
-  RewriteRule ^$ /hat/en [R=302,L]
+  RewriteRule ^$ /hat/en/ [R=302,L]
 
   # 优先匹配 Next.js 预渲染的静态 HTML 文件（如 /hat/zh -> zh.html, /hat/en -> en.html）
   RewriteCond %{REQUEST_FILENAME} !-f
