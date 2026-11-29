@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { GoogleAnalytics } from '@/components/GoogleAnalytics'
-import type { Locale } from '@/lib/i18n'
-import { generateStructuredData, seoConfigs } from '@/lib/seo'
+import { getLocaleBundle, type Locale } from '@/lib/i18n'
+import { generateStructuredData } from '@/lib/seo'
 
 interface RootLayoutShellProps {
   locale: Locale
@@ -22,12 +22,11 @@ const THEME_INIT_SCRIPT = `
 `
 
 export function RootLayoutShell({ locale, isRoot = false, children }: RootLayoutShellProps) {
-  const seo = seoConfigs[locale]
+  const { dictionary, seo } = getLocaleBundle(locale)
   const structuredData = generateStructuredData(locale, isRoot)
-  const htmlLang = locale === 'en' ? 'en' : 'zh-CN'
 
   return (
-    <html lang={htmlLang} suppressHydrationWarning>
+    <html lang={dictionary.htmlLang} suppressHydrationWarning>
       {/* eslint-disable-next-line @next/next/no-head-element */}
       <head>
         {/* Resource hints for faster hat asset and analytics loading */}

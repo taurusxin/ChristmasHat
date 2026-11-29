@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { ChevronDown, Layers, ShieldCheck, Smartphone, Sparkles } from 'lucide-react'
-import type { Dictionary, FeatureItem, Locale } from '@/lib/i18n'
+import { LOCALE_LIST, type Dictionary, type FeatureItem, type Locale } from '@/lib/i18n'
 
 interface SEOContentSectionsProps {
   locale: Locale
@@ -125,6 +125,20 @@ export function SEOContentSections({ locale, dict }: SEOContentSectionsProps) {
       {/* Footer */}
       <footer className="border-t border-slate-200/80 py-8 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
         <p className="mb-3">{dict.footer.privacyNote}</p>
+        <div className="mb-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5">
+          {LOCALE_LIST.map((item) => (
+            <Link
+              key={item.code}
+              href={`/${item.code}`}
+              hrefLang={item.dictionary.htmlLang}
+              className={`transition hover:text-[#c41e3a] hover:underline ${
+                locale === item.code ? 'font-semibold text-slate-800 dark:text-slate-100' : ''
+              }`}
+            >
+              {item.nativeName}
+            </Link>
+          ))}
+        </div>
         <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
           <a
             href="https://www.taurusxin.com/"
@@ -134,30 +148,6 @@ export function SEOContentSections({ locale, dict }: SEOContentSectionsProps) {
           >
             {dict.footer.blogLink}
           </a>
-          <span aria-hidden="true" className="text-slate-300 dark:text-slate-700">
-            ·
-          </span>
-          <Link
-            href="/zh"
-            hrefLang="zh-CN"
-            className={`transition hover:text-[#c41e3a] hover:underline ${
-              locale === 'zh' ? 'font-semibold text-slate-700 dark:text-slate-200' : ''
-            }`}
-          >
-            简体中文
-          </Link>
-          <span aria-hidden="true" className="text-slate-300 dark:text-slate-700">
-            /
-          </span>
-          <Link
-            href="/en"
-            hrefLang="en-US"
-            className={`transition hover:text-[#c41e3a] hover:underline ${
-              locale === 'en' ? 'font-semibold text-slate-700 dark:text-slate-200' : ''
-            }`}
-          >
-            English
-          </Link>
           <span aria-hidden="true" className="text-slate-300 dark:text-slate-700">
             ·
           </span>
