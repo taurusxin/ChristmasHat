@@ -1,0 +1,68 @@
+# Apache Configuration for Christmas Hat Generator (Next.js Static Export)
+# 头像加圣诞帽 Apache 配置
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /hat/
+
+  # 语言检测和重定向 (仅对根路径生效，静态语言路径直接返回预渲染 HTML)
+  RewriteCond %{REQUEST_URI} ^/hat/?$
+  RewriteCond %{HTTP:Accept-Language} ^zh [NC]
+  RewriteRule ^$ /hat/zh [R=302,L]
+
+  RewriteCond %{REQUEST_URI} ^/hat/?$
+  RewriteCond %{HTTP:Accept-Language} ^en [NC]
+  RewriteRule ^$ /hat/en [R=302,L]
+
+  RewriteCond %{REQUEST_URI} ^/hat/?$
+  RewriteRule ^$ /hat/zh [R=302,L]
+
+  # 优先匹配 Next.js 预渲染的静态 HTML 文件（如 /hat/zh -> zh.html, /hat/en -> en.html）
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.*)$ $1.html [L]
+
+  # 回退至默认首页
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /hat/index.html [L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(jpg|jpeg|png|gif|webp|svg|ico|woff2)$">
+    Header set Cache-Control "max-age=31536000, public, immutable"
+  </FilesMatch>
+
+  <FilesMatch "\.(html|htm)$">
+    Header set Cache-Control "max-age=3600, must-revalidate"
+  </FilesMatch>
+
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .css .js .xml .json .webmanifest
+ErrorDocument 404 /hat/index.html

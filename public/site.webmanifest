@@ -1,0 +1,26 @@
+{
+  "name": "头像加圣诞帽 | Christmas Hat Generator",
+  "short_name": "Christmas Hat",
+  "description": "免费在线头像加圣诞帽工具 | Free Online Christmas Hat Generator",
+  "start_url": "/hat/",
+  "scope": "/hat/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#c41e3a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/hat/android-chrome-96x96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/hat/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["photo", "entertainment", "utilities"],
+  "lang": "zh-CN",
+  "dir": "ltr"
+}

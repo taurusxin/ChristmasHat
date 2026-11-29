@@ -1,0 +1,25 @@
+# robots.txt for Christmas Hat Generator
+# https://tools.taurusxin.com/hat/
+
+User-agent: *
+Allow: /
+
+# Allow JS, CSS and static assets so search engines can render pages properly
+# (Blocking CSS/JS hurts Google rendering & Core Web Vitals evaluation)
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+Sitemap: https://tools.taurusxin.com/hat/sitemap.xml

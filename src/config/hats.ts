@@ -1,0 +1,36 @@
+/**
+ * 圣诞帽素材列表
+ * 直接在此数组中增删或调整图片 URL 即可扩充或排序帽子素材
+ */
+export const HAT_LIST: readonly string[] = [
+  'https://assets.taurusxin.com/tools/hats/1.png',
+  'https://assets.taurusxin.com/tools/hats/2.png',
+  'https://assets.taurusxin.com/tools/hats/3.png',
+  'https://assets.taurusxin.com/tools/hats/4.png',
+  'https://assets.taurusxin.com/tools/hats/5.png',
+  'https://assets.taurusxin.com/tools/hats/6.png',
+  'https://assets.taurusxin.com/tools/hats/7.png',
+  'https://assets.taurusxin.com/tools/hats/8.png',
+  'https://assets.taurusxin.com/tools/hats/9.png',
+  'https://assets.taurusxin.com/tools/hats/10.png',
+  'https://assets.taurusxin.com/tools/hats/11.png',
+  'https://assets.taurusxin.com/tools/hats/12.png',
+  'https://assets.taurusxin.com/tools/hats/13.png',
+  'https://assets.taurusxin.com/tools/hats/14.png',
+  'https://assets.taurusxin.com/tools/hats/15.png',
+  'https://assets.taurusxin.com/tools/hats/16.png',
+  'https://assets.taurusxin.com/tools/hats/17.png',
+  'https://assets.taurusxin.com/tools/hats/18.png',
+  'https://assets.taurusxin.com/tools/hats/19.png',
+  'https://assets.taurusxin.com/tools/hats/20.png',
+  'https://assets.taurusxin.com/tools/hats/21.png',
+  'https://assets.taurusxin.com/tools/hats/22.png',
+  'https://assets.taurusxin.com/tools/hats/23.png',
+  'https://assets.taurusxin.com/tools/hats/24.png',
+  'https://assets.taurusxin.com/tools/hats/25.png',
+  'https://assets.taurusxin.com/tools/hats/26.png',
+  'https://assets.taurusxin.com/tools/hats/27.png',
+  'https://assets.taurusxin.com/tools/hats/28.png',
+  'https://assets.taurusxin.com/tools/hats/29.png',
+  'https://assets.taurusxin.com/tools/hats/0.png',
+]
