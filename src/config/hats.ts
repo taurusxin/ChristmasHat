@@ -3,6 +3,11 @@
  * 直接在此数组中增删或调整图片 URL 即可扩充或排序帽子素材
  */
 export const HAT_LIST: readonly string[] = [
+  'https://cdn.taurusxin.com/tools/hats/santa-hat-tartan.png',
+  'https://cdn.taurusxin.com/tools/hats/santa-hat-star.png',
+  'https://cdn.taurusxin.com/tools/hats/santa-hat-elf.png',
+  'https://cdn.taurusxin.com/tools/hats/santa-hat-beanie.png',
+  'https://cdn.taurusxin.com/tools/hats/santa-hat-antlers.png',
   'https://cdn.taurusxin.com/tools/hats/1.png',
   'https://cdn.taurusxin.com/tools/hats/2.png',
   'https://cdn.taurusxin.com/tools/hats/3.png',
