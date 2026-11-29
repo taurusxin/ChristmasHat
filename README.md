@@ -67,12 +67,27 @@ export const HAT_LIST: readonly string[] = [
 
 ## 📦 部署说明
 
-项目默认以静态站点方式导出（`basePath: '/hat'`），执行 `pnpm build` 后将生成的 `out/` 目录托管到任意静态服务即可。仓库中已附带参考配置：
+### 1. 部署到 Vercel（推荐）
+
+直接导入 GitHub 仓库到 Vercel 即可，无需额外配置构建命令（默认 `pnpm build`，自动预渲染全部 8 种语言的静态页面）：
+
+- **挂载在 `/hat` 子路径（默认）**：无需设置环境变量，访问 `/` 会自动跳转至 `/hat`，`/hat/_next/static/*` 静态样式与脚本均可正常加载。
+- **部署在独立根域名（如 `https://hat.example.com/`）**：在 Vercel 项目 **Settings → Environment Variables** 中添加：
+  - `NEXT_PUBLIC_BASE_PATH` = `/`（或留空）
+  - `NEXT_PUBLIC_SITE_ORIGIN` = `https://hat.example.com`（可选，用于更新 canonical 与 SEO 链接）
+
+### 2. 静态导出部署（Nginx / Apache）
+
+如需导出纯静态 `out/` 目录自行托管，执行：
+
+```bash
+pnpm run build:static
+```
+
+将生成的 `out/` 目录部署至目标路径即可，仓库已附带服务器参考配置：
 
 - **Nginx**：[`nginx.conf.example`](./nginx.conf.example)
 - **Apache**：[`public/.htaccess`](./public/.htaccess)
-
-如需部署在根目录或其他子路径，修改 `next.config.ts` 中的 `basePath` 即可。
 
 ## 👤 作者与反馈
 

@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "build:static": "node -e \"process.env.STATIC_EXPORT='true'; require('child_process').execFileSync(process.execPath, ['./node_modules/next/dist/bin/next', 'build'], { stdio: 'inherit' })\"",
     "start": "next start",
     "lint": "eslint .",
     "type-check": "tsc --noEmit"

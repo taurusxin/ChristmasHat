@@ -1,18 +1,39 @@
 import type { NextConfig } from 'next'
 
-const isProd = process.env.NODE_ENV === 'production'
+const isStaticExport = process.env.STATIC_EXPORT === 'true'
+const isDev = process.env.NODE_ENV === 'development'
+
+// Default to '/hat' for https://tools.taurusxin.com/hat/
+// Set NEXT_PUBLIC_BASE_PATH="" in Vercel if deploying at a standalone domain root (/)
+const rawBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '/hat'
+const basePath = rawBasePath === '/' ? '' : rawBasePath.replace(/\/+$/, '')
 
 const nextConfig: NextConfig = {
-  // Deploy under https://tools.taurusxin.com/hat/
-  basePath: '/hat',
-  // Static HTML export in production for Nginx/Apache/CDN hosting with full pre-rendered SEO per locale
-  ...(isProd ? { output: 'export' } : {}),
+  ...(basePath ? { basePath } : {}),
+  // Only enable static HTML export when explicitly requested (e.g. `pnpm run build:static` for Nginx/Apache).
+  // On Vercel, native Next.js mode serves `basePath` assets properly while still statically pre-rendering all routes (SSG).
+  ...(isStaticExport ? { output: 'export' } : {}),
   trailingSlash: false,
   images: {
     unoptimized: true,
   },
+  // Redirect root `/` to `/hat` when deployed natively with a non-empty basePath (e.g. Vercel preview/default domain)
+  ...(!isStaticExport && basePath
+    ? {
+        async redirects() {
+          return [
+            {
+              source: '/',
+              destination: basePath,
+              basePath: false,
+              permanent: false,
+            },
+          ]
+        },
+      }
+    : {}),
   // In development, proxy external CDN assets to avoid CORS tainting on HTML5 Canvas
-  ...(!isProd
+  ...(isDev
     ? {
         async rewrites() {
           return [

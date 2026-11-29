@@ -1,5 +1,10 @@
-export const SITE_ORIGIN = 'https://tools.taurusxin.com'
-export const BASE_PATH = '/hat'
+const rawBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '/hat'
+
+export const SITE_ORIGIN = (process.env.NEXT_PUBLIC_SITE_ORIGIN ?? 'https://tools.taurusxin.com').replace(
+  /\/+$/,
+  ''
+)
+export const BASE_PATH = rawBasePath === '/' ? '' : rawBasePath.replace(/\/+$/, '')
 export const SITE_URL = `${SITE_ORIGIN}${BASE_PATH}`
 
 export {
