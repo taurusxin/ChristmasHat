@@ -67,6 +67,13 @@ export const en: LocaleBundle = {
       text: 'Newly upgraded in 2026 for an even smoother experience — thank you all for your continued support!',
       goToBlog: 'Visit my blog',
     },
+    counter: {
+      prefix: '',
+      suffix: 'festive avatars created',
+      liveLabel: 'Live',
+      createdPrefix: 'Festive avatar #',
+      createdSuffix: 'just created!',
+    },
     howTo: {
       heading: 'How to Add a Christmas Hat in 3 Easy Steps',
       subheading: 'No app installation, no sign-up required — create a festive profile picture in seconds',

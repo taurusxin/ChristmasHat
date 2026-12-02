@@ -67,6 +67,13 @@ export const ko: LocaleBundle = {
       text: '2026년 본 도구가 새롭게 업그레이드되어 더욱 쾌적한 사용 경험을 제공합니다. 변함없는 성원에 감사드립니다!',
       goToBlog: '블로그 방문하기',
     },
+    counter: {
+      prefix: '누적',
+      suffix: '개의 크리스마스 프사 제작',
+      liveLabel: '실시간',
+      createdPrefix: '',
+      createdSuffix: '번째 크리스마스 프사 완성!',
+    },
     howTo: {
       heading: '3단계로 크리스마스 프사 만들기',
       subheading: '앱 설치나 회원가입 없이 30초 만에 연말 분위기 가득한 프로필 완성',

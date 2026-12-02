@@ -32,11 +32,16 @@ const nextConfig: NextConfig = {
         },
       }
     : {}),
-  // In development, proxy external CDN assets to avoid CORS tainting on HTML5 Canvas
+  // In development, proxy external CDN assets & local Go counter API
   ...(isDev
     ? {
         async rewrites() {
           return [
+            {
+              source: '/api/v1/hat/:path*',
+              destination: 'http://127.0.0.1:8080/api/v1/hat/:path*',
+              basePath: false,
+            },
             {
               source: '/proxy/cdn/:path*',
               destination: 'https://cdn.taurusxin.com/:path*',

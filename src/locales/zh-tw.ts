@@ -66,6 +66,13 @@ export const zhTw: LocaleBundle = {
       text: '2026年本工具全新升級，今年帶來更流暢的使用體驗，感謝大家繼續支持！',
       goToBlog: '前往我的部落格',
     },
+    counter: {
+      prefix: '已累計製作',
+      suffix: '個聖誕頭像',
+      liveLabel: '即時統計',
+      createdPrefix: '第',
+      createdSuffix: '個聖誕頭像新鮮出爐！',
+    },
     howTo: {
       heading: '三步驟製作專屬聖誕節頭像',
       subheading: '免下載安裝軟體、免註冊登入，30 秒完成節日氛圍頭像',

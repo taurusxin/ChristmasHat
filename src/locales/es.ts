@@ -67,6 +67,13 @@ export const es: LocaleBundle = {
       text: 'En 2026 hemos renovado por completo esta herramienta para ofrecerte una experiencia aún más fluida. ¡Gracias por seguir apoyándonos!',
       goToBlog: 'Visitar mi blog',
     },
+    counter: {
+      prefix: '',
+      suffix: 'avatares navideños creados',
+      liveLabel: 'En vivo',
+      createdPrefix: '¡Avatar navideño #',
+      createdSuffix: 'recién creado!',
+    },
     howTo: {
       heading: 'Cómo Poner un Gorro de Navidad en 3 Pasos',
       subheading: 'Sin apps ni registros — crea tu foto de perfil navideña en segundos',

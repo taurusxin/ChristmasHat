@@ -51,3 +51,40 @@ body {
   touch-action: manipulation;
   border-radius: 0.75rem;
 }
+
+/* Real-time counter +1 float & number bump animations */
+@keyframes counterFloatUp {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 6px) scale(0.75);
+  }
+  20% {
+    opacity: 1;
+    transform: translate(-50%, -6px) scale(1.08);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -32px) scale(0.95);
+  }
+}
+
+@keyframes counterBump {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.16);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-counter-float {
+  animation: counterFloatUp 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-counter-bump {
+  display: inline-block;
+  animation: counterBump 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+}

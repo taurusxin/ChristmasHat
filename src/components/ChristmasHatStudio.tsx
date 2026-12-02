@@ -20,10 +20,12 @@ import {
   X,
 } from 'lucide-react'
 import { useCanvasEditor, type ExportFormat } from '@/hooks/useCanvasEditor'
+import { useHatCounter } from '@/hooks/useHatCounter'
 import { useHatManager } from '@/hooks/useHatManager'
 import { useIsMobile } from '@/hooks/useIsMobile'
 import { trackEvent } from '@/lib/analytics'
 import type { Dictionary, Locale } from '@/lib/i18n'
+import { LiveCounterBadge } from './LiveCounterBadge'
 
 interface ChristmasHatStudioProps {
   locale: Locale
@@ -42,6 +44,14 @@ function readFileAsDataURL(file: File): Promise<string> {
 export function ChristmasHatStudio({ locale, dict }: ChristmasHatStudioProps) {
   const isMobile = useIsMobile(768)
   const { hatList, currentHat, selectHat } = useHatManager()
+  const {
+    count: totalCreatedCount,
+    isConnected: isCounterLive,
+    pops: counterPops,
+    bumpKey: counterBumpKey,
+    lastCreatedNumber,
+    reportCreation,
+  } = useHatCounter()
 
   const {
     containerRef,
@@ -213,6 +223,7 @@ export function ChristmasHatStudio({ locale, dict }: ChristmasHatStudioProps) {
     setPreviewDataUrl(url)
     setPreviewOpen(true)
     trackEvent('avatar_preview', { format, hat_count: hatCount, locale })
+    void reportCreation()
   }
 
   const handleFormatChange = (nextFormat: ExportFormat) => {
@@ -236,9 +247,18 @@ export function ChristmasHatStudio({ locale, dict }: ChristmasHatStudioProps) {
     <section aria-label={dict.title} className="mx-auto max-w-5xl px-4 pt-6 sm:px-6 sm:pt-8">
       {/* Hero Title */}
       <div className="mb-6 text-center sm:mb-8">
-        <div className="mb-3 inline-flex items-center gap-1.5 rounded-full border border-red-200/80 bg-red-50/90 px-3 py-1 text-xs font-semibold text-[#c41e3a] dark:border-red-900/60 dark:bg-red-950/50 dark:text-red-300">
-          <Sparkles className="h-3.5 w-3.5" />
-          <span>{hatList.length} {dict.hats.countLabel}</span>
+        <div className="mb-3 flex flex-wrap items-center justify-center gap-2">
+          <div className="inline-flex items-center gap-1.5 rounded-full border border-red-200/80 bg-red-50/90 px-3 py-1 text-xs font-semibold text-[#c41e3a] dark:border-red-900/60 dark:bg-red-950/50 dark:text-red-300">
+            <Sparkles className="h-3.5 w-3.5" />
+            <span>{hatList.length} {dict.hats.countLabel}</span>
+          </div>
+          <LiveCounterBadge
+            count={totalCreatedCount}
+            isConnected={isCounterLive}
+            pops={counterPops}
+            bumpKey={counterBumpKey}
+            dict={dict}
+          />
         </div>
         <h1 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl dark:text-white">
           {dict.title}
@@ -604,6 +624,24 @@ export function ChristmasHatStudio({ locale, dict }: ChristmasHatStudioProps) {
             </div>
 
             <div className="overflow-y-auto p-5">
+              {lastCreatedNumber !== null && (
+                <div className="mb-3 flex items-center justify-center">
+                  <span className="inline-flex items-center gap-1.5 rounded-full border border-red-200/80 bg-red-50/90 px-3 py-1 text-xs font-semibold text-[#c41e3a] dark:border-red-900/60 dark:bg-red-950/50 dark:text-red-300">
+                    <span aria-hidden="true">🎉</span>
+                    <span>
+                      {dict.counter.createdPrefix}
+                      <strong className="mx-0.5 font-extrabold tabular-nums">
+                        {lastCreatedNumber.toLocaleString(dict.htmlLang)}
+                      </strong>
+                      {dict.counter.createdSuffix}
+                    </span>
+                    <span className="rounded-full bg-[#c41e3a] px-1.5 py-0.5 text-[10px] font-bold leading-none text-white">
+                      +1
+                    </span>
+                  </span>
+                </div>
+              )}
+
               <p className="mb-3 text-center text-xs font-medium text-slate-600 sm:text-sm dark:text-slate-300">
                 {isMobile ? dict.export.mobileHint : dict.export.desktopHint}
               </p>

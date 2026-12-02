@@ -1,4 +1,4 @@
-# Nginx Configuration Example for Christmas Hat Generator (Next.js Static Export)
+# Nginx Configuration Example for Christmas Hat Generator (Next.js Static Export + Go Counter API)
 #
 # 目录式导出结构（pnpm run build:static 生成的 out/）：
 #   out/index.html
@@ -7,8 +7,7 @@
 #   out/en/index.html
 #   out/ja/index.html ...
 #
-# 方式 A：直接放到网站根目录的 /hat 文件夹下（例如 /www/wwwroot/tools.taurusxin.com/hat/）
-# 此时使用 server 块的 root 即可，无需 alias：
+# 1. 前端静态站点：直接放到网站根目录的 /hat 文件夹下（例如 /www/wwwroot/tools.taurusxin.com/hat/）
 
 location /hat/ {
     index index.html;
@@ -44,7 +43,27 @@ location /hat/ {
     add_header Referrer-Policy "strict-origin-when-cross-origin" always;
 }
 
-# 方式 B：如果 out/ 不在网站根目录下，而是单独存放在其他路径，使用 alias：
+# 2. Go 实时计数后台反代（HTTP + WebSocket）
+location /api/v1/hat/ {
+    proxy_pass http://127.0.0.1:8080;
+    proxy_http_version 1.1;
+
+    # WebSocket Upgrade 支持
+    proxy_set_header Upgrade $http_upgrade;
+    proxy_set_header Connection "upgrade";
+
+    # 透传真实客户端 IP（用于限流）
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+
+    # 长连接超时时间
+    proxy_read_timeout 3600s;
+    proxy_send_timeout 3600s;
+}
+
+# 如果 out/ 不在网站根目录下，而是单独存放在其他路径，使用 alias：
 # location /hat/ {
 #     alias /path/to/your/out/;
 #     index index.html;

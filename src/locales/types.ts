@@ -76,6 +76,13 @@ export interface Dictionary {
     text: string
     goToBlog: string
   }
+  counter: {
+    prefix: string
+    suffix: string
+    liveLabel: string
+    createdPrefix: string
+    createdSuffix: string
+  }
   howTo: {
     heading: string
     subheading: string

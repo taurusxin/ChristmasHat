@@ -67,6 +67,13 @@ export const ja: LocaleBundle = {
       text: '2026年に本ツールを全面リニューアルし、より快適な使い心地になりました。引き続きご愛顧ありがとうございます！',
       goToBlog: '作者のブログへ',
     },
+    counter: {
+      prefix: '累計',
+      suffix: '件のサンタ帽アイコンを作成',
+      liveLabel: 'リアルタイム',
+      createdPrefix: '',
+      createdSuffix: '番目のアイコンが完成しました！',
+    },
     howTo: {
       heading: '3ステップでクリスマスアイコンを作成',
       subheading: 'アプリ不要・登録不要。わずか数秒でSNSアイコンをクリスマス仕様に',

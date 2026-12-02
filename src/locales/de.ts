@@ -67,6 +67,13 @@ export const de: LocaleBundle = {
       text: '2026 wurde dieses Tool komplett erneuert und bietet dir jetzt ein noch flüssigeres Erlebnis. Vielen Dank für deine weitere Unterstützung!',
       goToBlog: 'Meinen Blog besuchen',
     },
+    counter: {
+      prefix: '',
+      suffix: 'Weihnachts-Avatare erstellt',
+      liveLabel: 'Live',
+      createdPrefix: 'Weihnachts-Avatar #',
+      createdSuffix: 'erstellt!',
+    },
     howTo: {
       heading: 'In 3 Schritten zur Weihnachtsmütze auf dem Profilbild',
       subheading: 'Keine App, keine Anmeldung — in wenigen Sekunden bereit für die Feiertage',

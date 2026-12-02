@@ -67,6 +67,13 @@ export const fr: LocaleBundle = {
       text: 'En 2026, cet outil a été entièrement repensé pour une expérience encore plus fluide. Merci à tous pour votre soutien continu !',
       goToBlog: 'Visiter mon blog',
     },
+    counter: {
+      prefix: '',
+      suffix: 'avatars de Noël créés',
+      liveLabel: 'En direct',
+      createdPrefix: 'Avatar de Noël n°',
+      createdSuffix: 'créé !',
+    },
     howTo: {
       heading: 'Ajouter un Bonnet de Noël en 3 Étapes',
       subheading: 'Sans inscription ni application — créez votre photo de profil festive en quelques secondes',
